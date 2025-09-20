@@ -1,0 +1,10 @@
+C:\Work Space\BTL!\BTL!\T\obj\Debug\T.csproj.AssemblyReference.cache
+C:\Work Space\BTL!\BTL!\T\obj\Debug\T.Properties.Resources.resources
+C:\Work Space\BTL!\BTL!\T\obj\Debug\T.csproj.GenerateResource.cache
+C:\Work Space\BTL!\BTL!\T\obj\Debug\T.csproj.CoreCompileInputs.cache
+C:\Work Space\BTL!\BTL!\T\bin\Debug\T.exe.config
+C:\Work Space\BTL!\BTL!\T\bin\Debug\T.exe
+C:\Work Space\BTL!\BTL!\T\bin\Debug\T.pdb
+C:\Work Space\BTL!\BTL!\T\obj\Debug\T_.FormSV.resources
+C:\Work Space\BTL!\BTL!\T\obj\Debug\T.exe
+C:\Work Space\BTL!\BTL!\T\obj\Debug\T.pdb

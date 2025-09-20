@@ -1,0 +1,708 @@
+C:\Users\daota\Documents\C#\BTL!\BTL!\bin\Debug\BTL!.exe.config
+C:\Users\daota\Documents\C#\BTL!\BTL!\bin\Debug\BTL!.exe
+C:\Users\daota\Documents\C#\BTL!\BTL!\bin\Debug\BTL!.pdb
+C:\Users\daota\Documents\C#\BTL!\BTL!\obj\Debug\BTL!.csproj.AssemblyReference.cache
+C:\Users\daota\Documents\C#\BTL!\BTL!\obj\Debug\BTL_.FormMain.resources
+C:\Users\daota\Documents\C#\BTL!\BTL!\obj\Debug\BTL_.FormSV.resources
+C:\Users\daota\Documents\C#\BTL!\BTL!\obj\Debug\BTL_.Properties.Resources.resources
+C:\Users\daota\Documents\C#\BTL!\BTL!\obj\Debug\BTL!.csproj.GenerateResource.cache
+C:\Users\daota\Documents\C#\BTL!\BTL!\obj\Debug\BTL!.csproj.CoreCompileInputs.cache
+C:\Users\daota\Documents\C#\BTL!\BTL!\obj\Debug\BTL!.exe
+C:\Users\daota\Documents\C#\BTL!\BTL!\obj\Debug\BTL!.pdb
+C:\Users\daota\Documents\C#\BTL!\BTL!\obj\Debug\BTL_.FormGv.resources
+C:\Users\daota\Documents\C#\BTL!\BTL!\obj\Debug\BTL_.FormDangNhap.resources
+C:\Users\daota\Documents\C#\BTL!\BTL!\obj\Debug\BTL_.FormMonHoc.resources
+C:\Users\daota\Documents\C#\BTL!\BTL!\obj\Debug\BTL_.FormLop.resources
+C:\Users\daota\Documents\C#\BTL!\BTL!\bin\Debug\Microsoft.ReportViewer.Common.dll
+C:\Users\daota\Documents\C#\BTL!\BTL!\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+C:\Users\daota\Documents\C#\BTL!\BTL!\bin\Debug\Microsoft.ReportViewer.Design.dll
+C:\Users\daota\Documents\C#\BTL!\BTL!\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+C:\Users\daota\Documents\C#\BTL!\BTL!\bin\Debug\Microsoft.ReportViewer.WinForms.dll
+C:\Users\daota\Documents\C#\BTL!\BTL!\bin\Debug\Microsoft.SqlServer.Types.dll
+C:\Users\daota\Documents\C#\BTL!\BTL!\bin\Debug\EnvDTE.dll
+C:\Users\daota\Documents\C#\BTL!\BTL!\bin\Debug\stdole.dll
+C:\Users\daota\Documents\C#\BTL!\BTL!\bin\Debug\de\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\daota\Documents\C#\BTL!\BTL!\bin\Debug\es\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\daota\Documents\C#\BTL!\BTL!\bin\Debug\fr\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\daota\Documents\C#\BTL!\BTL!\bin\Debug\it\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\daota\Documents\C#\BTL!\BTL!\bin\Debug\ja\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\daota\Documents\C#\BTL!\BTL!\bin\Debug\ko\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\daota\Documents\C#\BTL!\BTL!\bin\Debug\pt\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\daota\Documents\C#\BTL!\BTL!\bin\Debug\ru\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\daota\Documents\C#\BTL!\BTL!\bin\Debug\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\daota\Documents\C#\BTL!\BTL!\bin\Debug\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\daota\Documents\C#\BTL!\BTL!\bin\Debug\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\daota\Documents\C#\BTL!\BTL!\bin\Debug\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\daota\Documents\C#\BTL!\BTL!\bin\Debug\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\daota\Documents\C#\BTL!\BTL!\bin\Debug\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\daota\Documents\C#\BTL!\BTL!\bin\Debug\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\daota\Documents\C#\BTL!\BTL!\bin\Debug\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\daota\Documents\C#\BTL!\BTL!\bin\Debug\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\daota\Documents\C#\BTL!\BTL!\bin\Debug\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\daota\Documents\C#\BTL!\BTL!\bin\Debug\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\daota\Documents\C#\BTL!\BTL!\bin\Debug\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\daota\Documents\C#\BTL!\BTL!\bin\Debug\de\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\daota\Documents\C#\BTL!\BTL!\bin\Debug\es\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\daota\Documents\C#\BTL!\BTL!\bin\Debug\fr\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\daota\Documents\C#\BTL!\BTL!\bin\Debug\it\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\daota\Documents\C#\BTL!\BTL!\bin\Debug\ja\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\daota\Documents\C#\BTL!\BTL!\bin\Debug\ko\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\daota\Documents\C#\BTL!\BTL!\bin\Debug\pt\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\daota\Documents\C#\BTL!\BTL!\bin\Debug\ru\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\daota\Documents\C#\BTL!\BTL!\bin\Debug\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\daota\Documents\C#\BTL!\BTL!\bin\Debug\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\daota\Documents\C#\BTL!\BTL!\bin\Debug\de\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\daota\Documents\C#\BTL!\BTL!\bin\Debug\es\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\daota\Documents\C#\BTL!\BTL!\bin\Debug\fr\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\daota\Documents\C#\BTL!\BTL!\bin\Debug\it\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\daota\Documents\C#\BTL!\BTL!\bin\Debug\ja\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\daota\Documents\C#\BTL!\BTL!\bin\Debug\ko\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\daota\Documents\C#\BTL!\BTL!\bin\Debug\pt\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\daota\Documents\C#\BTL!\BTL!\bin\Debug\ru\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\daota\Documents\C#\BTL!\BTL!\bin\Debug\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\daota\Documents\C#\BTL!\BTL!\bin\Debug\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\daota\Documents\C#\BTL!\BTL!\obj\Debug\BTL!.csproj.Up2Date
+C:\Users\daota\Documents\C#\BTL!\BTL!\obj\Debug\BTL_.FormBCSV.resources
+C:\Users\daota\Documents\C#\BTL!\BTL!\obj\Debug\BTL_.FormBCGV.resources
+C:\Users\daota\Documents\C#\BTL!\BTL!\obj\Debug\BTL_.FormBCMH.resources
+C:\Users\daota\Documents\C#\BTL!\BTL!\obj\Debug\BTL_.FormBCL.resources
+C:\Work Space\BTL!\BTL!\BTL!\bin\Debug\BTL!.exe.config
+C:\Work Space\BTL!\BTL!\BTL!\bin\Debug\BTL!.exe
+C:\Work Space\BTL!\BTL!\BTL!\bin\Debug\BTL!.pdb
+C:\Work Space\BTL!\BTL!\BTL!\bin\Debug\Microsoft.ReportViewer.Common.dll
+C:\Work Space\BTL!\BTL!\BTL!\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+C:\Work Space\BTL!\BTL!\BTL!\bin\Debug\Microsoft.ReportViewer.Design.dll
+C:\Work Space\BTL!\BTL!\BTL!\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+C:\Work Space\BTL!\BTL!\BTL!\bin\Debug\Microsoft.ReportViewer.WinForms.dll
+C:\Work Space\BTL!\BTL!\BTL!\bin\Debug\Microsoft.SqlServer.Types.dll
+C:\Work Space\BTL!\BTL!\BTL!\bin\Debug\EnvDTE.dll
+C:\Work Space\BTL!\BTL!\BTL!\bin\Debug\stdole.dll
+C:\Work Space\BTL!\BTL!\BTL!\bin\Debug\de\Microsoft.ReportViewer.Common.resources.dll
+C:\Work Space\BTL!\BTL!\BTL!\bin\Debug\es\Microsoft.ReportViewer.Common.resources.dll
+C:\Work Space\BTL!\BTL!\BTL!\bin\Debug\fr\Microsoft.ReportViewer.Common.resources.dll
+C:\Work Space\BTL!\BTL!\BTL!\bin\Debug\it\Microsoft.ReportViewer.Common.resources.dll
+C:\Work Space\BTL!\BTL!\BTL!\bin\Debug\ja\Microsoft.ReportViewer.Common.resources.dll
+C:\Work Space\BTL!\BTL!\BTL!\bin\Debug\ko\Microsoft.ReportViewer.Common.resources.dll
+C:\Work Space\BTL!\BTL!\BTL!\bin\Debug\pt\Microsoft.ReportViewer.Common.resources.dll
+C:\Work Space\BTL!\BTL!\BTL!\bin\Debug\ru\Microsoft.ReportViewer.Common.resources.dll
+C:\Work Space\BTL!\BTL!\BTL!\bin\Debug\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+C:\Work Space\BTL!\BTL!\BTL!\bin\Debug\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+C:\Work Space\BTL!\BTL!\BTL!\bin\Debug\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Work Space\BTL!\BTL!\BTL!\bin\Debug\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Work Space\BTL!\BTL!\BTL!\bin\Debug\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Work Space\BTL!\BTL!\BTL!\bin\Debug\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Work Space\BTL!\BTL!\BTL!\bin\Debug\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Work Space\BTL!\BTL!\BTL!\bin\Debug\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Work Space\BTL!\BTL!\BTL!\bin\Debug\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Work Space\BTL!\BTL!\BTL!\bin\Debug\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Work Space\BTL!\BTL!\BTL!\bin\Debug\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Work Space\BTL!\BTL!\BTL!\bin\Debug\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Work Space\BTL!\BTL!\BTL!\bin\Debug\de\Microsoft.ReportViewer.Design.resources.dll
+C:\Work Space\BTL!\BTL!\BTL!\bin\Debug\es\Microsoft.ReportViewer.Design.resources.dll
+C:\Work Space\BTL!\BTL!\BTL!\bin\Debug\fr\Microsoft.ReportViewer.Design.resources.dll
+C:\Work Space\BTL!\BTL!\BTL!\bin\Debug\it\Microsoft.ReportViewer.Design.resources.dll
+C:\Work Space\BTL!\BTL!\BTL!\bin\Debug\ja\Microsoft.ReportViewer.Design.resources.dll
+C:\Work Space\BTL!\BTL!\BTL!\bin\Debug\ko\Microsoft.ReportViewer.Design.resources.dll
+C:\Work Space\BTL!\BTL!\BTL!\bin\Debug\pt\Microsoft.ReportViewer.Design.resources.dll
+C:\Work Space\BTL!\BTL!\BTL!\bin\Debug\ru\Microsoft.ReportViewer.Design.resources.dll
+C:\Work Space\BTL!\BTL!\BTL!\bin\Debug\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+C:\Work Space\BTL!\BTL!\BTL!\bin\Debug\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+C:\Work Space\BTL!\BTL!\BTL!\bin\Debug\de\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Work Space\BTL!\BTL!\BTL!\bin\Debug\es\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Work Space\BTL!\BTL!\BTL!\bin\Debug\fr\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Work Space\BTL!\BTL!\BTL!\bin\Debug\it\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Work Space\BTL!\BTL!\BTL!\bin\Debug\ja\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Work Space\BTL!\BTL!\BTL!\bin\Debug\ko\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Work Space\BTL!\BTL!\BTL!\bin\Debug\pt\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Work Space\BTL!\BTL!\BTL!\bin\Debug\ru\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Work Space\BTL!\BTL!\BTL!\bin\Debug\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Work Space\BTL!\BTL!\BTL!\bin\Debug\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Work Space\BTL!\BTL!\BTL!\obj\Debug\BTL!.csproj.AssemblyReference.cache
+C:\Work Space\BTL!\BTL!\BTL!\obj\Debug\BTL_.FormBCGV.resources
+C:\Work Space\BTL!\BTL!\BTL!\obj\Debug\BTL_.FormBCL.resources
+C:\Work Space\BTL!\BTL!\BTL!\obj\Debug\BTL_.FormBCSV.resources
+C:\Work Space\BTL!\BTL!\BTL!\obj\Debug\BTL_.FormDangNhap.resources
+C:\Work Space\BTL!\BTL!\BTL!\obj\Debug\BTL_.FormGv.resources
+C:\Work Space\BTL!\BTL!\BTL!\obj\Debug\BTL_.FormLop.resources
+C:\Work Space\BTL!\BTL!\BTL!\obj\Debug\BTL_.FormMain.resources
+C:\Work Space\BTL!\BTL!\BTL!\obj\Debug\BTL_.FormBCMH.resources
+C:\Work Space\BTL!\BTL!\BTL!\obj\Debug\BTL_.FormMonHoc.resources
+C:\Work Space\BTL!\BTL!\BTL!\obj\Debug\BTL_.FormSV.resources
+C:\Work Space\BTL!\BTL!\BTL!\obj\Debug\BTL_.Properties.Resources.resources
+C:\Work Space\BTL!\BTL!\BTL!\obj\Debug\BTL!.csproj.GenerateResource.cache
+C:\Work Space\BTL!\BTL!\BTL!\obj\Debug\BTL!.csproj.CoreCompileInputs.cache
+C:\Work Space\BTL!\BTL!\BTL!\obj\Debug\BTL!.csproj.Up2Date
+C:\Work Space\BTL!\BTL!\BTL!\obj\Debug\BTL!.exe
+C:\Work Space\BTL!\BTL!\BTL!\obj\Debug\BTL!.pdb
+C:\Work Space\BTL!\BTL!2\BTL!\bin\Debug\BTL!.exe.config
+C:\Work Space\BTL!\BTL!2\BTL!\bin\Debug\BTL!.exe
+C:\Work Space\BTL!\BTL!2\BTL!\bin\Debug\BTL!.pdb
+C:\Work Space\BTL!\BTL!2\BTL!\bin\Debug\Microsoft.ReportViewer.Common.dll
+C:\Work Space\BTL!\BTL!2\BTL!\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+C:\Work Space\BTL!\BTL!2\BTL!\bin\Debug\Microsoft.ReportViewer.Design.dll
+C:\Work Space\BTL!\BTL!2\BTL!\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+C:\Work Space\BTL!\BTL!2\BTL!\bin\Debug\Microsoft.ReportViewer.WinForms.dll
+C:\Work Space\BTL!\BTL!2\BTL!\bin\Debug\Microsoft.SqlServer.Types.dll
+C:\Work Space\BTL!\BTL!2\BTL!\bin\Debug\EnvDTE.dll
+C:\Work Space\BTL!\BTL!2\BTL!\bin\Debug\stdole.dll
+C:\Work Space\BTL!\BTL!2\BTL!\bin\Debug\de\Microsoft.ReportViewer.Common.resources.dll
+C:\Work Space\BTL!\BTL!2\BTL!\bin\Debug\es\Microsoft.ReportViewer.Common.resources.dll
+C:\Work Space\BTL!\BTL!2\BTL!\bin\Debug\fr\Microsoft.ReportViewer.Common.resources.dll
+C:\Work Space\BTL!\BTL!2\BTL!\bin\Debug\it\Microsoft.ReportViewer.Common.resources.dll
+C:\Work Space\BTL!\BTL!2\BTL!\bin\Debug\ja\Microsoft.ReportViewer.Common.resources.dll
+C:\Work Space\BTL!\BTL!2\BTL!\bin\Debug\ko\Microsoft.ReportViewer.Common.resources.dll
+C:\Work Space\BTL!\BTL!2\BTL!\bin\Debug\pt\Microsoft.ReportViewer.Common.resources.dll
+C:\Work Space\BTL!\BTL!2\BTL!\bin\Debug\ru\Microsoft.ReportViewer.Common.resources.dll
+C:\Work Space\BTL!\BTL!2\BTL!\bin\Debug\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+C:\Work Space\BTL!\BTL!2\BTL!\bin\Debug\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+C:\Work Space\BTL!\BTL!2\BTL!\bin\Debug\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Work Space\BTL!\BTL!2\BTL!\bin\Debug\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Work Space\BTL!\BTL!2\BTL!\bin\Debug\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Work Space\BTL!\BTL!2\BTL!\bin\Debug\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Work Space\BTL!\BTL!2\BTL!\bin\Debug\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Work Space\BTL!\BTL!2\BTL!\bin\Debug\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Work Space\BTL!\BTL!2\BTL!\bin\Debug\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Work Space\BTL!\BTL!2\BTL!\bin\Debug\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Work Space\BTL!\BTL!2\BTL!\bin\Debug\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Work Space\BTL!\BTL!2\BTL!\bin\Debug\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Work Space\BTL!\BTL!2\BTL!\bin\Debug\de\Microsoft.ReportViewer.Design.resources.dll
+C:\Work Space\BTL!\BTL!2\BTL!\bin\Debug\es\Microsoft.ReportViewer.Design.resources.dll
+C:\Work Space\BTL!\BTL!2\BTL!\bin\Debug\fr\Microsoft.ReportViewer.Design.resources.dll
+C:\Work Space\BTL!\BTL!2\BTL!\bin\Debug\it\Microsoft.ReportViewer.Design.resources.dll
+C:\Work Space\BTL!\BTL!2\BTL!\bin\Debug\ja\Microsoft.ReportViewer.Design.resources.dll
+C:\Work Space\BTL!\BTL!2\BTL!\bin\Debug\ko\Microsoft.ReportViewer.Design.resources.dll
+C:\Work Space\BTL!\BTL!2\BTL!\bin\Debug\pt\Microsoft.ReportViewer.Design.resources.dll
+C:\Work Space\BTL!\BTL!2\BTL!\bin\Debug\ru\Microsoft.ReportViewer.Design.resources.dll
+C:\Work Space\BTL!\BTL!2\BTL!\bin\Debug\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+C:\Work Space\BTL!\BTL!2\BTL!\bin\Debug\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+C:\Work Space\BTL!\BTL!2\BTL!\bin\Debug\de\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Work Space\BTL!\BTL!2\BTL!\bin\Debug\es\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Work Space\BTL!\BTL!2\BTL!\bin\Debug\fr\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Work Space\BTL!\BTL!2\BTL!\bin\Debug\it\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Work Space\BTL!\BTL!2\BTL!\bin\Debug\ja\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Work Space\BTL!\BTL!2\BTL!\bin\Debug\ko\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Work Space\BTL!\BTL!2\BTL!\bin\Debug\pt\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Work Space\BTL!\BTL!2\BTL!\bin\Debug\ru\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Work Space\BTL!\BTL!2\BTL!\bin\Debug\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Work Space\BTL!\BTL!2\BTL!\bin\Debug\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Work Space\BTL!\BTL!2\BTL!\obj\Debug\BTL!.csproj.AssemblyReference.cache
+C:\Work Space\BTL!\BTL!2\BTL!\obj\Debug\BTL_.FormBCGV.resources
+C:\Work Space\BTL!\BTL!2\BTL!\obj\Debug\BTL_.FormBCL.resources
+C:\Work Space\BTL!\BTL!2\BTL!\obj\Debug\BTL_.FormBCSV.resources
+C:\Work Space\BTL!\BTL!2\BTL!\obj\Debug\BTL_.FormDangNhap.resources
+C:\Work Space\BTL!\BTL!2\BTL!\obj\Debug\BTL_.FormLop.resources
+C:\Work Space\BTL!\BTL!2\BTL!\obj\Debug\BTL_.FormMain.resources
+C:\Work Space\BTL!\BTL!2\BTL!\obj\Debug\BTL_.FormBCMH.resources
+C:\Work Space\BTL!\BTL!2\BTL!\obj\Debug\BTL_.FormMonHoc.resources
+C:\Work Space\BTL!\BTL!2\BTL!\obj\Debug\BTL_.FormSV.resources
+C:\Work Space\BTL!\BTL!2\BTL!\obj\Debug\BTL_.Properties.Resources.resources
+C:\Work Space\BTL!\BTL!2\BTL!\obj\Debug\BTL!.csproj.GenerateResource.cache
+C:\Work Space\BTL!\BTL!2\BTL!\obj\Debug\BTL!.csproj.CoreCompileInputs.cache
+C:\Work Space\BTL!\BTL!2\BTL!\obj\Debug\BTL!.csproj.Up2Date
+C:\Work Space\BTL!\BTL!2\BTL!\obj\Debug\BTL!.exe
+C:\Work Space\BTL!\BTL!2\BTL!\obj\Debug\BTL!.pdb
+C:\Work Space\BTL!\BTL!2\BTL!\obj\Debug\BTL_.FormDiem.resources
+C:\Users\Admin\Downloads\BTL!2\BTL!\bin\Debug\BTL!.exe.config
+C:\Users\Admin\Downloads\BTL!2\BTL!\bin\Debug\BTL!.exe
+C:\Users\Admin\Downloads\BTL!2\BTL!\bin\Debug\BTL!.pdb
+C:\Users\Admin\Downloads\BTL!2\BTL!\bin\Debug\Microsoft.ReportViewer.Common.dll
+C:\Users\Admin\Downloads\BTL!2\BTL!\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+C:\Users\Admin\Downloads\BTL!2\BTL!\bin\Debug\Microsoft.ReportViewer.Design.dll
+C:\Users\Admin\Downloads\BTL!2\BTL!\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+C:\Users\Admin\Downloads\BTL!2\BTL!\bin\Debug\Microsoft.ReportViewer.WinForms.dll
+C:\Users\Admin\Downloads\BTL!2\BTL!\bin\Debug\Microsoft.SqlServer.Types.dll
+C:\Users\Admin\Downloads\BTL!2\BTL!\bin\Debug\EnvDTE.dll
+C:\Users\Admin\Downloads\BTL!2\BTL!\bin\Debug\stdole.dll
+C:\Users\Admin\Downloads\BTL!2\BTL!\bin\Debug\de\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\Admin\Downloads\BTL!2\BTL!\bin\Debug\es\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\Admin\Downloads\BTL!2\BTL!\bin\Debug\fr\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\Admin\Downloads\BTL!2\BTL!\bin\Debug\it\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\Admin\Downloads\BTL!2\BTL!\bin\Debug\ja\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\Admin\Downloads\BTL!2\BTL!\bin\Debug\ko\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\Admin\Downloads\BTL!2\BTL!\bin\Debug\pt\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\Admin\Downloads\BTL!2\BTL!\bin\Debug\ru\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\Admin\Downloads\BTL!2\BTL!\bin\Debug\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\Admin\Downloads\BTL!2\BTL!\bin\Debug\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\Admin\Downloads\BTL!2\BTL!\bin\Debug\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\Admin\Downloads\BTL!2\BTL!\bin\Debug\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\Admin\Downloads\BTL!2\BTL!\bin\Debug\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\Admin\Downloads\BTL!2\BTL!\bin\Debug\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\Admin\Downloads\BTL!2\BTL!\bin\Debug\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\Admin\Downloads\BTL!2\BTL!\bin\Debug\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\Admin\Downloads\BTL!2\BTL!\bin\Debug\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\Admin\Downloads\BTL!2\BTL!\bin\Debug\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\Admin\Downloads\BTL!2\BTL!\bin\Debug\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\Admin\Downloads\BTL!2\BTL!\bin\Debug\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\Admin\Downloads\BTL!2\BTL!\bin\Debug\de\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\Admin\Downloads\BTL!2\BTL!\bin\Debug\es\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\Admin\Downloads\BTL!2\BTL!\bin\Debug\fr\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\Admin\Downloads\BTL!2\BTL!\bin\Debug\it\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\Admin\Downloads\BTL!2\BTL!\bin\Debug\ja\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\Admin\Downloads\BTL!2\BTL!\bin\Debug\ko\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\Admin\Downloads\BTL!2\BTL!\bin\Debug\pt\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\Admin\Downloads\BTL!2\BTL!\bin\Debug\ru\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\Admin\Downloads\BTL!2\BTL!\bin\Debug\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\Admin\Downloads\BTL!2\BTL!\bin\Debug\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\Admin\Downloads\BTL!2\BTL!\bin\Debug\de\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\Admin\Downloads\BTL!2\BTL!\bin\Debug\es\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\Admin\Downloads\BTL!2\BTL!\bin\Debug\fr\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\Admin\Downloads\BTL!2\BTL!\bin\Debug\it\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\Admin\Downloads\BTL!2\BTL!\bin\Debug\ja\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\Admin\Downloads\BTL!2\BTL!\bin\Debug\ko\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\Admin\Downloads\BTL!2\BTL!\bin\Debug\pt\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\Admin\Downloads\BTL!2\BTL!\bin\Debug\ru\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\Admin\Downloads\BTL!2\BTL!\bin\Debug\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\Admin\Downloads\BTL!2\BTL!\bin\Debug\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\Admin\Downloads\BTL!2\BTL!\obj\Debug\BTL!.csproj.AssemblyReference.cache
+C:\Users\Admin\Downloads\BTL!2\BTL!\obj\Debug\BTL_.FormBCGV.resources
+C:\Users\Admin\Downloads\BTL!2\BTL!\obj\Debug\BTL_.FormBCL.resources
+C:\Users\Admin\Downloads\BTL!2\BTL!\obj\Debug\BTL_.FormBCSV.resources
+C:\Users\Admin\Downloads\BTL!2\BTL!\obj\Debug\BTL_.FormDangNhap.resources
+C:\Users\Admin\Downloads\BTL!2\BTL!\obj\Debug\BTL_.FormDiem.resources
+C:\Users\Admin\Downloads\BTL!2\BTL!\obj\Debug\BTL_.FormLop.resources
+C:\Users\Admin\Downloads\BTL!2\BTL!\obj\Debug\BTL_.FormMain.resources
+C:\Users\Admin\Downloads\BTL!2\BTL!\obj\Debug\BTL_.FormBCMH.resources
+C:\Users\Admin\Downloads\BTL!2\BTL!\obj\Debug\BTL_.FormMonHoc.resources
+C:\Users\Admin\Downloads\BTL!2\BTL!\obj\Debug\BTL_.FormSV.resources
+C:\Users\Admin\Downloads\BTL!2\BTL!\obj\Debug\BTL_.Properties.Resources.resources
+C:\Users\Admin\Downloads\BTL!2\BTL!\obj\Debug\BTL!.csproj.GenerateResource.cache
+C:\Users\Admin\Downloads\BTL!2\BTL!\obj\Debug\BTL!.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Downloads\BTL!2\BTL!\obj\Debug\BTL!.csproj.Up2Date
+C:\Users\Admin\Downloads\BTL!2\BTL!\obj\Debug\BTL!.exe
+C:\Users\Admin\Downloads\BTL!2\BTL!\obj\Debug\BTL!.pdb
+C:\Users\Admin\Downloads\BTL!2\BTL!\obj\Debug\BTL_.FormDiemSV.resources
+C:\Work Space\Phong-BTL!2\BTL!\bin\Debug\BTL!.exe.config
+C:\Work Space\Phong-BTL!2\BTL!\bin\Debug\BTL!.exe
+C:\Work Space\Phong-BTL!2\BTL!\bin\Debug\BTL!.pdb
+C:\Work Space\Phong-BTL!2\BTL!\bin\Debug\Microsoft.ReportViewer.Common.dll
+C:\Work Space\Phong-BTL!2\BTL!\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+C:\Work Space\Phong-BTL!2\BTL!\bin\Debug\Microsoft.ReportViewer.Design.dll
+C:\Work Space\Phong-BTL!2\BTL!\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+C:\Work Space\Phong-BTL!2\BTL!\bin\Debug\Microsoft.ReportViewer.WinForms.dll
+C:\Work Space\Phong-BTL!2\BTL!\bin\Debug\Microsoft.SqlServer.Types.dll
+C:\Work Space\Phong-BTL!2\BTL!\bin\Debug\EnvDTE.dll
+C:\Work Space\Phong-BTL!2\BTL!\bin\Debug\stdole.dll
+C:\Work Space\Phong-BTL!2\BTL!\bin\Debug\de\Microsoft.ReportViewer.Common.resources.dll
+C:\Work Space\Phong-BTL!2\BTL!\bin\Debug\es\Microsoft.ReportViewer.Common.resources.dll
+C:\Work Space\Phong-BTL!2\BTL!\bin\Debug\fr\Microsoft.ReportViewer.Common.resources.dll
+C:\Work Space\Phong-BTL!2\BTL!\bin\Debug\it\Microsoft.ReportViewer.Common.resources.dll
+C:\Work Space\Phong-BTL!2\BTL!\bin\Debug\ja\Microsoft.ReportViewer.Common.resources.dll
+C:\Work Space\Phong-BTL!2\BTL!\bin\Debug\ko\Microsoft.ReportViewer.Common.resources.dll
+C:\Work Space\Phong-BTL!2\BTL!\bin\Debug\pt\Microsoft.ReportViewer.Common.resources.dll
+C:\Work Space\Phong-BTL!2\BTL!\bin\Debug\ru\Microsoft.ReportViewer.Common.resources.dll
+C:\Work Space\Phong-BTL!2\BTL!\bin\Debug\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+C:\Work Space\Phong-BTL!2\BTL!\bin\Debug\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+C:\Work Space\Phong-BTL!2\BTL!\bin\Debug\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Work Space\Phong-BTL!2\BTL!\bin\Debug\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Work Space\Phong-BTL!2\BTL!\bin\Debug\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Work Space\Phong-BTL!2\BTL!\bin\Debug\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Work Space\Phong-BTL!2\BTL!\bin\Debug\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Work Space\Phong-BTL!2\BTL!\bin\Debug\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Work Space\Phong-BTL!2\BTL!\bin\Debug\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Work Space\Phong-BTL!2\BTL!\bin\Debug\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Work Space\Phong-BTL!2\BTL!\bin\Debug\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Work Space\Phong-BTL!2\BTL!\bin\Debug\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Work Space\Phong-BTL!2\BTL!\bin\Debug\de\Microsoft.ReportViewer.Design.resources.dll
+C:\Work Space\Phong-BTL!2\BTL!\bin\Debug\es\Microsoft.ReportViewer.Design.resources.dll
+C:\Work Space\Phong-BTL!2\BTL!\bin\Debug\fr\Microsoft.ReportViewer.Design.resources.dll
+C:\Work Space\Phong-BTL!2\BTL!\bin\Debug\it\Microsoft.ReportViewer.Design.resources.dll
+C:\Work Space\Phong-BTL!2\BTL!\bin\Debug\ja\Microsoft.ReportViewer.Design.resources.dll
+C:\Work Space\Phong-BTL!2\BTL!\bin\Debug\ko\Microsoft.ReportViewer.Design.resources.dll
+C:\Work Space\Phong-BTL!2\BTL!\bin\Debug\pt\Microsoft.ReportViewer.Design.resources.dll
+C:\Work Space\Phong-BTL!2\BTL!\bin\Debug\ru\Microsoft.ReportViewer.Design.resources.dll
+C:\Work Space\Phong-BTL!2\BTL!\bin\Debug\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+C:\Work Space\Phong-BTL!2\BTL!\bin\Debug\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+C:\Work Space\Phong-BTL!2\BTL!\bin\Debug\de\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Work Space\Phong-BTL!2\BTL!\bin\Debug\es\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Work Space\Phong-BTL!2\BTL!\bin\Debug\fr\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Work Space\Phong-BTL!2\BTL!\bin\Debug\it\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Work Space\Phong-BTL!2\BTL!\bin\Debug\ja\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Work Space\Phong-BTL!2\BTL!\bin\Debug\ko\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Work Space\Phong-BTL!2\BTL!\bin\Debug\pt\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Work Space\Phong-BTL!2\BTL!\bin\Debug\ru\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Work Space\Phong-BTL!2\BTL!\bin\Debug\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Work Space\Phong-BTL!2\BTL!\bin\Debug\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Work Space\Phong-BTL!2\BTL!\obj\Debug\BTL!.csproj.AssemblyReference.cache
+C:\Work Space\Phong-BTL!2\BTL!\obj\Debug\BTL_.FormDiemSV.resources
+C:\Work Space\Phong-BTL!2\BTL!\obj\Debug\BTL_.FormBCGV.resources
+C:\Work Space\Phong-BTL!2\BTL!\obj\Debug\BTL_.FormBCL.resources
+C:\Work Space\Phong-BTL!2\BTL!\obj\Debug\BTL_.FormBCSV.resources
+C:\Work Space\Phong-BTL!2\BTL!\obj\Debug\BTL_.FormDangNhap.resources
+C:\Work Space\Phong-BTL!2\BTL!\obj\Debug\BTL_.FormDiem.resources
+C:\Work Space\Phong-BTL!2\BTL!\obj\Debug\BTL_.FormLop.resources
+C:\Work Space\Phong-BTL!2\BTL!\obj\Debug\BTL_.FormMain.resources
+C:\Work Space\Phong-BTL!2\BTL!\obj\Debug\BTL_.FormBCMH.resources
+C:\Work Space\Phong-BTL!2\BTL!\obj\Debug\BTL_.FormMonHoc.resources
+C:\Work Space\Phong-BTL!2\BTL!\obj\Debug\BTL_.FormSV.resources
+C:\Work Space\Phong-BTL!2\BTL!\obj\Debug\BTL_.Properties.Resources.resources
+C:\Work Space\Phong-BTL!2\BTL!\obj\Debug\BTL!.csproj.GenerateResource.cache
+C:\Work Space\Phong-BTL!2\BTL!\obj\Debug\BTL!.csproj.CoreCompileInputs.cache
+C:\Work Space\Phong-BTL!2\BTL!\obj\Debug\BTL!.csproj.Up2Date
+C:\Work Space\Phong-BTL!2\BTL!\obj\Debug\BTL!.exe
+C:\Work Space\Phong-BTL!2\BTL!\obj\Debug\BTL!.pdb
+C:\Work Space\Phong-BTL!2\BTL!\bin\Debug\EPPlus.dll
+C:\Work Space\Phong-BTL!2\BTL!\bin\Debug\EPPlus.Interfaces.dll
+C:\Work Space\Phong-BTL!2\BTL!\bin\Debug\EPPlus.System.Drawing.dll
+C:\Work Space\Phong-BTL!2\BTL!\bin\Debug\Microsoft.IO.RecyclableMemoryStream.dll
+C:\Work Space\Phong-BTL!2\BTL!\bin\Debug\System.Buffers.dll
+C:\Work Space\Phong-BTL!2\BTL!\bin\Debug\System.ComponentModel.Annotations.dll
+C:\Work Space\Phong-BTL!2\BTL!\bin\Debug\System.Drawing.Common.dll
+C:\Work Space\Phong-BTL!2\BTL!\bin\Debug\System.Memory.dll
+C:\Work Space\Phong-BTL!2\BTL!\bin\Debug\System.Numerics.Vectors.dll
+C:\Work Space\Phong-BTL!2\BTL!\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Work Space\Phong-BTL!2\BTL!\bin\Debug\EPPlus.xml
+C:\Work Space\Phong-BTL!2\BTL!\bin\Debug\Microsoft.IO.RecyclableMemoryStream.xml
+C:\Work Space\Phong-BTL!2\BTL!\bin\Debug\System.Buffers.xml
+C:\Work Space\Phong-BTL!2\BTL!\bin\Debug\System.Drawing.Common.pdb
+C:\Work Space\Phong-BTL!2\BTL!\bin\Debug\System.Drawing.Common.xml
+C:\Work Space\Phong-BTL!2\BTL!\bin\Debug\System.Memory.xml
+C:\Work Space\Phong-BTL!2\BTL!\bin\Debug\System.Numerics.Vectors.xml
+C:\Work Space\Phong-BTL!2\BTL!\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\daota\Downloads\QuangViet-BTL!2\QuangViet-BTL!2\BTL!\bin\Debug\BTL!.exe.config
+C:\Users\daota\Downloads\QuangViet-BTL!2\QuangViet-BTL!2\BTL!\bin\Debug\BTL!.exe
+C:\Users\daota\Downloads\QuangViet-BTL!2\QuangViet-BTL!2\BTL!\bin\Debug\BTL!.pdb
+C:\Users\daota\Downloads\QuangViet-BTL!2\QuangViet-BTL!2\BTL!\bin\Debug\EPPlus.dll
+C:\Users\daota\Downloads\QuangViet-BTL!2\QuangViet-BTL!2\BTL!\bin\Debug\EPPlus.Interfaces.dll
+C:\Users\daota\Downloads\QuangViet-BTL!2\QuangViet-BTL!2\BTL!\bin\Debug\EPPlus.System.Drawing.dll
+C:\Users\daota\Downloads\QuangViet-BTL!2\QuangViet-BTL!2\BTL!\bin\Debug\Microsoft.IO.RecyclableMemoryStream.dll
+C:\Users\daota\Downloads\QuangViet-BTL!2\QuangViet-BTL!2\BTL!\bin\Debug\Microsoft.ReportViewer.Common.dll
+C:\Users\daota\Downloads\QuangViet-BTL!2\QuangViet-BTL!2\BTL!\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+C:\Users\daota\Downloads\QuangViet-BTL!2\QuangViet-BTL!2\BTL!\bin\Debug\Microsoft.ReportViewer.Design.dll
+C:\Users\daota\Downloads\QuangViet-BTL!2\QuangViet-BTL!2\BTL!\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+C:\Users\daota\Downloads\QuangViet-BTL!2\QuangViet-BTL!2\BTL!\bin\Debug\Microsoft.ReportViewer.WinForms.dll
+C:\Users\daota\Downloads\QuangViet-BTL!2\QuangViet-BTL!2\BTL!\bin\Debug\Microsoft.SqlServer.Types.dll
+C:\Users\daota\Downloads\QuangViet-BTL!2\QuangViet-BTL!2\BTL!\bin\Debug\System.Buffers.dll
+C:\Users\daota\Downloads\QuangViet-BTL!2\QuangViet-BTL!2\BTL!\bin\Debug\System.ComponentModel.Annotations.dll
+C:\Users\daota\Downloads\QuangViet-BTL!2\QuangViet-BTL!2\BTL!\bin\Debug\System.Drawing.Common.dll
+C:\Users\daota\Downloads\QuangViet-BTL!2\QuangViet-BTL!2\BTL!\bin\Debug\System.Memory.dll
+C:\Users\daota\Downloads\QuangViet-BTL!2\QuangViet-BTL!2\BTL!\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\daota\Downloads\QuangViet-BTL!2\QuangViet-BTL!2\BTL!\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\daota\Downloads\QuangViet-BTL!2\QuangViet-BTL!2\BTL!\bin\Debug\EnvDTE.dll
+C:\Users\daota\Downloads\QuangViet-BTL!2\QuangViet-BTL!2\BTL!\bin\Debug\stdole.dll
+C:\Users\daota\Downloads\QuangViet-BTL!2\QuangViet-BTL!2\BTL!\bin\Debug\EPPlus.xml
+C:\Users\daota\Downloads\QuangViet-BTL!2\QuangViet-BTL!2\BTL!\bin\Debug\Microsoft.IO.RecyclableMemoryStream.xml
+C:\Users\daota\Downloads\QuangViet-BTL!2\QuangViet-BTL!2\BTL!\bin\Debug\System.Buffers.xml
+C:\Users\daota\Downloads\QuangViet-BTL!2\QuangViet-BTL!2\BTL!\bin\Debug\System.Drawing.Common.pdb
+C:\Users\daota\Downloads\QuangViet-BTL!2\QuangViet-BTL!2\BTL!\bin\Debug\System.Drawing.Common.xml
+C:\Users\daota\Downloads\QuangViet-BTL!2\QuangViet-BTL!2\BTL!\bin\Debug\System.Memory.xml
+C:\Users\daota\Downloads\QuangViet-BTL!2\QuangViet-BTL!2\BTL!\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\daota\Downloads\QuangViet-BTL!2\QuangViet-BTL!2\BTL!\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\daota\Downloads\QuangViet-BTL!2\QuangViet-BTL!2\BTL!\bin\Debug\de\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\daota\Downloads\QuangViet-BTL!2\QuangViet-BTL!2\BTL!\bin\Debug\es\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\daota\Downloads\QuangViet-BTL!2\QuangViet-BTL!2\BTL!\bin\Debug\fr\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\daota\Downloads\QuangViet-BTL!2\QuangViet-BTL!2\BTL!\bin\Debug\it\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\daota\Downloads\QuangViet-BTL!2\QuangViet-BTL!2\BTL!\bin\Debug\ja\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\daota\Downloads\QuangViet-BTL!2\QuangViet-BTL!2\BTL!\bin\Debug\ko\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\daota\Downloads\QuangViet-BTL!2\QuangViet-BTL!2\BTL!\bin\Debug\pt\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\daota\Downloads\QuangViet-BTL!2\QuangViet-BTL!2\BTL!\bin\Debug\ru\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\daota\Downloads\QuangViet-BTL!2\QuangViet-BTL!2\BTL!\bin\Debug\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\daota\Downloads\QuangViet-BTL!2\QuangViet-BTL!2\BTL!\bin\Debug\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\daota\Downloads\QuangViet-BTL!2\QuangViet-BTL!2\BTL!\bin\Debug\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\daota\Downloads\QuangViet-BTL!2\QuangViet-BTL!2\BTL!\bin\Debug\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\daota\Downloads\QuangViet-BTL!2\QuangViet-BTL!2\BTL!\bin\Debug\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\daota\Downloads\QuangViet-BTL!2\QuangViet-BTL!2\BTL!\bin\Debug\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\daota\Downloads\QuangViet-BTL!2\QuangViet-BTL!2\BTL!\bin\Debug\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\daota\Downloads\QuangViet-BTL!2\QuangViet-BTL!2\BTL!\bin\Debug\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\daota\Downloads\QuangViet-BTL!2\QuangViet-BTL!2\BTL!\bin\Debug\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\daota\Downloads\QuangViet-BTL!2\QuangViet-BTL!2\BTL!\bin\Debug\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\daota\Downloads\QuangViet-BTL!2\QuangViet-BTL!2\BTL!\bin\Debug\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\daota\Downloads\QuangViet-BTL!2\QuangViet-BTL!2\BTL!\bin\Debug\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\daota\Downloads\QuangViet-BTL!2\QuangViet-BTL!2\BTL!\bin\Debug\de\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\daota\Downloads\QuangViet-BTL!2\QuangViet-BTL!2\BTL!\bin\Debug\es\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\daota\Downloads\QuangViet-BTL!2\QuangViet-BTL!2\BTL!\bin\Debug\fr\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\daota\Downloads\QuangViet-BTL!2\QuangViet-BTL!2\BTL!\bin\Debug\it\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\daota\Downloads\QuangViet-BTL!2\QuangViet-BTL!2\BTL!\bin\Debug\ja\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\daota\Downloads\QuangViet-BTL!2\QuangViet-BTL!2\BTL!\bin\Debug\ko\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\daota\Downloads\QuangViet-BTL!2\QuangViet-BTL!2\BTL!\bin\Debug\pt\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\daota\Downloads\QuangViet-BTL!2\QuangViet-BTL!2\BTL!\bin\Debug\ru\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\daota\Downloads\QuangViet-BTL!2\QuangViet-BTL!2\BTL!\bin\Debug\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\daota\Downloads\QuangViet-BTL!2\QuangViet-BTL!2\BTL!\bin\Debug\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\daota\Downloads\QuangViet-BTL!2\QuangViet-BTL!2\BTL!\bin\Debug\de\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\daota\Downloads\QuangViet-BTL!2\QuangViet-BTL!2\BTL!\bin\Debug\es\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\daota\Downloads\QuangViet-BTL!2\QuangViet-BTL!2\BTL!\bin\Debug\fr\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\daota\Downloads\QuangViet-BTL!2\QuangViet-BTL!2\BTL!\bin\Debug\it\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\daota\Downloads\QuangViet-BTL!2\QuangViet-BTL!2\BTL!\bin\Debug\ja\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\daota\Downloads\QuangViet-BTL!2\QuangViet-BTL!2\BTL!\bin\Debug\ko\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\daota\Downloads\QuangViet-BTL!2\QuangViet-BTL!2\BTL!\bin\Debug\pt\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\daota\Downloads\QuangViet-BTL!2\QuangViet-BTL!2\BTL!\bin\Debug\ru\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\daota\Downloads\QuangViet-BTL!2\QuangViet-BTL!2\BTL!\bin\Debug\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\daota\Downloads\QuangViet-BTL!2\QuangViet-BTL!2\BTL!\bin\Debug\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\daota\Downloads\QuangViet-BTL!2\QuangViet-BTL!2\BTL!\obj\Debug\BTL!.csproj.AssemblyReference.cache
+C:\Users\daota\Downloads\QuangViet-BTL!2\QuangViet-BTL!2\BTL!\obj\Debug\BTL_.FormDiemSV.resources
+C:\Users\daota\Downloads\QuangViet-BTL!2\QuangViet-BTL!2\BTL!\obj\Debug\BTL_.FormBCGV.resources
+C:\Users\daota\Downloads\QuangViet-BTL!2\QuangViet-BTL!2\BTL!\obj\Debug\BTL_.FormBCL.resources
+C:\Users\daota\Downloads\QuangViet-BTL!2\QuangViet-BTL!2\BTL!\obj\Debug\BTL_.FormBCSV.resources
+C:\Users\daota\Downloads\QuangViet-BTL!2\QuangViet-BTL!2\BTL!\obj\Debug\BTL_.FormDangNhap.resources
+C:\Users\daota\Downloads\QuangViet-BTL!2\QuangViet-BTL!2\BTL!\obj\Debug\BTL_.FormDiem.resources
+C:\Users\daota\Downloads\QuangViet-BTL!2\QuangViet-BTL!2\BTL!\obj\Debug\BTL_.FormLop.resources
+C:\Users\daota\Downloads\QuangViet-BTL!2\QuangViet-BTL!2\BTL!\obj\Debug\BTL_.FormMain.resources
+C:\Users\daota\Downloads\QuangViet-BTL!2\QuangViet-BTL!2\BTL!\obj\Debug\BTL_.FormBCMH.resources
+C:\Users\daota\Downloads\QuangViet-BTL!2\QuangViet-BTL!2\BTL!\obj\Debug\BTL_.FormMonHoc.resources
+C:\Users\daota\Downloads\QuangViet-BTL!2\QuangViet-BTL!2\BTL!\obj\Debug\BTL_.FormSV.resources
+C:\Users\daota\Downloads\QuangViet-BTL!2\QuangViet-BTL!2\BTL!\obj\Debug\BTL_.Properties.Resources.resources
+C:\Users\daota\Downloads\QuangViet-BTL!2\QuangViet-BTL!2\BTL!\obj\Debug\BTL!.csproj.GenerateResource.cache
+C:\Users\daota\Downloads\QuangViet-BTL!2\QuangViet-BTL!2\BTL!\obj\Debug\BTL!.csproj.CoreCompileInputs.cache
+C:\Users\daota\Downloads\QuangViet-BTL!2\QuangViet-BTL!2\BTL!\obj\Debug\BTL!.csproj.Up2Date
+C:\Users\daota\Downloads\QuangViet-BTL!2\QuangViet-BTL!2\BTL!\obj\Debug\BTL!.exe
+C:\Users\daota\Downloads\QuangViet-BTL!2\QuangViet-BTL!2\BTL!\obj\Debug\BTL!.pdb
+C:\Users\daota\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\BTL!.exe.config
+C:\Users\daota\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\BTL!.exe
+C:\Users\daota\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\BTL!.pdb
+C:\Users\daota\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\EPPlus.dll
+C:\Users\daota\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\EPPlus.Interfaces.dll
+C:\Users\daota\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\EPPlus.System.Drawing.dll
+C:\Users\daota\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\Microsoft.IO.RecyclableMemoryStream.dll
+C:\Users\daota\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\Microsoft.ReportViewer.Common.dll
+C:\Users\daota\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+C:\Users\daota\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\Microsoft.ReportViewer.Design.dll
+C:\Users\daota\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+C:\Users\daota\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\Microsoft.ReportViewer.WinForms.dll
+C:\Users\daota\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\Microsoft.SqlServer.Types.dll
+C:\Users\daota\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\System.Buffers.dll
+C:\Users\daota\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\System.ComponentModel.Annotations.dll
+C:\Users\daota\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\System.Drawing.Common.dll
+C:\Users\daota\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\System.Memory.dll
+C:\Users\daota\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\daota\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\daota\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\EnvDTE.dll
+C:\Users\daota\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\stdole.dll
+C:\Users\daota\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\EPPlus.xml
+C:\Users\daota\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\Microsoft.IO.RecyclableMemoryStream.xml
+C:\Users\daota\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\System.Buffers.xml
+C:\Users\daota\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\System.Drawing.Common.pdb
+C:\Users\daota\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\System.Drawing.Common.xml
+C:\Users\daota\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\System.Memory.xml
+C:\Users\daota\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\daota\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\daota\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\de\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\daota\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\es\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\daota\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\fr\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\daota\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\it\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\daota\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\ja\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\daota\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\ko\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\daota\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\pt\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\daota\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\ru\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\daota\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\daota\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\daota\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\daota\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\daota\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\daota\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\daota\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\daota\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\daota\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\daota\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\daota\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\daota\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\daota\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\de\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\daota\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\es\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\daota\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\fr\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\daota\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\it\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\daota\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\ja\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\daota\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\ko\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\daota\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\pt\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\daota\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\ru\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\daota\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\daota\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\daota\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\de\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\daota\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\es\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\daota\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\fr\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\daota\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\it\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\daota\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\ja\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\daota\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\ko\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\daota\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\pt\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\daota\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\ru\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\daota\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\daota\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\daota\Downloads\Long_BTL!2\Long_BTL!\BTL!\obj\Debug\BTL!.csproj.AssemblyReference.cache
+C:\Users\daota\Downloads\Long_BTL!2\Long_BTL!\BTL!\obj\Debug\BTL_.FormDiemSV.resources
+C:\Users\daota\Downloads\Long_BTL!2\Long_BTL!\BTL!\obj\Debug\BTL_.FormBCGV.resources
+C:\Users\daota\Downloads\Long_BTL!2\Long_BTL!\BTL!\obj\Debug\BTL_.FormBCL.resources
+C:\Users\daota\Downloads\Long_BTL!2\Long_BTL!\BTL!\obj\Debug\BTL_.FormBCSV.resources
+C:\Users\daota\Downloads\Long_BTL!2\Long_BTL!\BTL!\obj\Debug\BTL_.FormDangNhap.resources
+C:\Users\daota\Downloads\Long_BTL!2\Long_BTL!\BTL!\obj\Debug\BTL_.FormDiem.resources
+C:\Users\daota\Downloads\Long_BTL!2\Long_BTL!\BTL!\obj\Debug\BTL_.FormLop.resources
+C:\Users\daota\Downloads\Long_BTL!2\Long_BTL!\BTL!\obj\Debug\BTL_.FormMain.resources
+C:\Users\daota\Downloads\Long_BTL!2\Long_BTL!\BTL!\obj\Debug\BTL_.FormBCMH.resources
+C:\Users\daota\Downloads\Long_BTL!2\Long_BTL!\BTL!\obj\Debug\BTL_.FormMonHoc.resources
+C:\Users\daota\Downloads\Long_BTL!2\Long_BTL!\BTL!\obj\Debug\BTL_.FormSV.resources
+C:\Users\daota\Downloads\Long_BTL!2\Long_BTL!\BTL!\obj\Debug\BTL_.Properties.Resources.resources
+C:\Users\daota\Downloads\Long_BTL!2\Long_BTL!\BTL!\obj\Debug\BTL!.csproj.GenerateResource.cache
+C:\Users\daota\Downloads\Long_BTL!2\Long_BTL!\BTL!\obj\Debug\BTL!.csproj.CoreCompileInputs.cache
+C:\Users\daota\Downloads\Long_BTL!2\Long_BTL!\BTL!\obj\Debug\BTL!.csproj.Up2Date
+C:\Users\daota\Downloads\Long_BTL!2\Long_BTL!\BTL!\obj\Debug\BTL!.exe
+C:\Users\daota\Downloads\Long_BTL!2\Long_BTL!\BTL!\obj\Debug\BTL!.pdb
+C:\Users\ngovi\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\BTL!.exe.config
+C:\Users\ngovi\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\BTL!.exe
+C:\Users\ngovi\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\BTL!.pdb
+C:\Users\ngovi\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\EPPlus.dll
+C:\Users\ngovi\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\EPPlus.Interfaces.dll
+C:\Users\ngovi\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\EPPlus.System.Drawing.dll
+C:\Users\ngovi\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\Microsoft.IO.RecyclableMemoryStream.dll
+C:\Users\ngovi\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\Microsoft.ReportViewer.Common.dll
+C:\Users\ngovi\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+C:\Users\ngovi\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\Microsoft.ReportViewer.Design.dll
+C:\Users\ngovi\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+C:\Users\ngovi\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\Microsoft.ReportViewer.WinForms.dll
+C:\Users\ngovi\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\Microsoft.SqlServer.Types.dll
+C:\Users\ngovi\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\System.Buffers.dll
+C:\Users\ngovi\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\System.ComponentModel.Annotations.dll
+C:\Users\ngovi\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\System.Drawing.Common.dll
+C:\Users\ngovi\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\System.Memory.dll
+C:\Users\ngovi\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\ngovi\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\ngovi\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\EnvDTE.dll
+C:\Users\ngovi\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\stdole.dll
+C:\Users\ngovi\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\EPPlus.xml
+C:\Users\ngovi\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\Microsoft.IO.RecyclableMemoryStream.xml
+C:\Users\ngovi\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\System.Buffers.xml
+C:\Users\ngovi\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\System.Drawing.Common.pdb
+C:\Users\ngovi\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\System.Drawing.Common.xml
+C:\Users\ngovi\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\System.Memory.xml
+C:\Users\ngovi\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\ngovi\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\ngovi\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\de\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\ngovi\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\es\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\ngovi\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\fr\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\ngovi\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\it\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\ngovi\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\ja\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\ngovi\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\ko\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\ngovi\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\pt\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\ngovi\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\ru\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\ngovi\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\ngovi\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\ngovi\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\ngovi\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\ngovi\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\ngovi\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\ngovi\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\ngovi\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\ngovi\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\ngovi\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\ngovi\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\ngovi\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\ngovi\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\de\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\ngovi\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\es\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\ngovi\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\fr\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\ngovi\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\it\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\ngovi\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\ja\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\ngovi\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\ko\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\ngovi\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\pt\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\ngovi\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\ru\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\ngovi\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\ngovi\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\ngovi\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\de\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\ngovi\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\es\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\ngovi\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\fr\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\ngovi\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\it\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\ngovi\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\ja\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\ngovi\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\ko\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\ngovi\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\pt\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\ngovi\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\ru\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\ngovi\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\ngovi\Downloads\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\ngovi\Downloads\Long_BTL!2\Long_BTL!\BTL!\obj\Debug\BTL!.csproj.AssemblyReference.cache
+C:\Users\ngovi\Downloads\Long_BTL!2\Long_BTL!\BTL!\obj\Debug\BTL_.FormDiemSV.resources
+C:\Users\ngovi\Downloads\Long_BTL!2\Long_BTL!\BTL!\obj\Debug\BTL_.FormBCGV.resources
+C:\Users\ngovi\Downloads\Long_BTL!2\Long_BTL!\BTL!\obj\Debug\BTL_.FormBCL.resources
+C:\Users\ngovi\Downloads\Long_BTL!2\Long_BTL!\BTL!\obj\Debug\BTL_.FormBCSV.resources
+C:\Users\ngovi\Downloads\Long_BTL!2\Long_BTL!\BTL!\obj\Debug\BTL_.FormDangNhap.resources
+C:\Users\ngovi\Downloads\Long_BTL!2\Long_BTL!\BTL!\obj\Debug\BTL_.FormDiem.resources
+C:\Users\ngovi\Downloads\Long_BTL!2\Long_BTL!\BTL!\obj\Debug\BTL_.FormLop.resources
+C:\Users\ngovi\Downloads\Long_BTL!2\Long_BTL!\BTL!\obj\Debug\BTL_.FormMain.resources
+C:\Users\ngovi\Downloads\Long_BTL!2\Long_BTL!\BTL!\obj\Debug\BTL_.FormBCMH.resources
+C:\Users\ngovi\Downloads\Long_BTL!2\Long_BTL!\BTL!\obj\Debug\BTL_.FormMonHoc.resources
+C:\Users\ngovi\Downloads\Long_BTL!2\Long_BTL!\BTL!\obj\Debug\BTL_.FormSV.resources
+C:\Users\ngovi\Downloads\Long_BTL!2\Long_BTL!\BTL!\obj\Debug\BTL_.Properties.Resources.resources
+C:\Users\ngovi\Downloads\Long_BTL!2\Long_BTL!\BTL!\obj\Debug\BTL!.csproj.GenerateResource.cache
+C:\Users\ngovi\Downloads\Long_BTL!2\Long_BTL!\BTL!\obj\Debug\BTL!.csproj.CoreCompileInputs.cache
+C:\Users\ngovi\Downloads\Long_BTL!2\Long_BTL!\BTL!\obj\Debug\BTL!.csproj.Up2Date
+C:\Users\ngovi\Downloads\Long_BTL!2\Long_BTL!\BTL!\obj\Debug\BTL!.exe
+C:\Users\ngovi\Downloads\Long_BTL!2\Long_BTL!\BTL!\obj\Debug\BTL!.pdb
+C:\Users\daota\Downloads\Long_BTL!2 (1)\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\BTL!.exe.config
+C:\Users\daota\Downloads\Long_BTL!2 (1)\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\BTL!.exe
+C:\Users\daota\Downloads\Long_BTL!2 (1)\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\BTL!.pdb
+C:\Users\daota\Downloads\Long_BTL!2 (1)\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\EPPlus.dll
+C:\Users\daota\Downloads\Long_BTL!2 (1)\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\EPPlus.Interfaces.dll
+C:\Users\daota\Downloads\Long_BTL!2 (1)\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\EPPlus.System.Drawing.dll
+C:\Users\daota\Downloads\Long_BTL!2 (1)\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\Microsoft.IO.RecyclableMemoryStream.dll
+C:\Users\daota\Downloads\Long_BTL!2 (1)\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\Microsoft.ReportViewer.Common.dll
+C:\Users\daota\Downloads\Long_BTL!2 (1)\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+C:\Users\daota\Downloads\Long_BTL!2 (1)\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\Microsoft.ReportViewer.Design.dll
+C:\Users\daota\Downloads\Long_BTL!2 (1)\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+C:\Users\daota\Downloads\Long_BTL!2 (1)\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\Microsoft.ReportViewer.WinForms.dll
+C:\Users\daota\Downloads\Long_BTL!2 (1)\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\Microsoft.SqlServer.Types.dll
+C:\Users\daota\Downloads\Long_BTL!2 (1)\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\System.Buffers.dll
+C:\Users\daota\Downloads\Long_BTL!2 (1)\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\System.ComponentModel.Annotations.dll
+C:\Users\daota\Downloads\Long_BTL!2 (1)\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\System.Drawing.Common.dll
+C:\Users\daota\Downloads\Long_BTL!2 (1)\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\System.Memory.dll
+C:\Users\daota\Downloads\Long_BTL!2 (1)\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\daota\Downloads\Long_BTL!2 (1)\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\daota\Downloads\Long_BTL!2 (1)\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\EnvDTE.dll
+C:\Users\daota\Downloads\Long_BTL!2 (1)\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\stdole.dll
+C:\Users\daota\Downloads\Long_BTL!2 (1)\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\EPPlus.xml
+C:\Users\daota\Downloads\Long_BTL!2 (1)\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\Microsoft.IO.RecyclableMemoryStream.xml
+C:\Users\daota\Downloads\Long_BTL!2 (1)\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\System.Buffers.xml
+C:\Users\daota\Downloads\Long_BTL!2 (1)\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\System.Drawing.Common.pdb
+C:\Users\daota\Downloads\Long_BTL!2 (1)\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\System.Drawing.Common.xml
+C:\Users\daota\Downloads\Long_BTL!2 (1)\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\System.Memory.xml
+C:\Users\daota\Downloads\Long_BTL!2 (1)\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\daota\Downloads\Long_BTL!2 (1)\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\daota\Downloads\Long_BTL!2 (1)\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\de\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\daota\Downloads\Long_BTL!2 (1)\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\es\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\daota\Downloads\Long_BTL!2 (1)\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\fr\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\daota\Downloads\Long_BTL!2 (1)\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\it\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\daota\Downloads\Long_BTL!2 (1)\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\ja\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\daota\Downloads\Long_BTL!2 (1)\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\ko\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\daota\Downloads\Long_BTL!2 (1)\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\pt\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\daota\Downloads\Long_BTL!2 (1)\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\ru\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\daota\Downloads\Long_BTL!2 (1)\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\daota\Downloads\Long_BTL!2 (1)\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\daota\Downloads\Long_BTL!2 (1)\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\daota\Downloads\Long_BTL!2 (1)\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\daota\Downloads\Long_BTL!2 (1)\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\daota\Downloads\Long_BTL!2 (1)\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\daota\Downloads\Long_BTL!2 (1)\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\daota\Downloads\Long_BTL!2 (1)\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\daota\Downloads\Long_BTL!2 (1)\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\daota\Downloads\Long_BTL!2 (1)\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\daota\Downloads\Long_BTL!2 (1)\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\daota\Downloads\Long_BTL!2 (1)\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\daota\Downloads\Long_BTL!2 (1)\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\de\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\daota\Downloads\Long_BTL!2 (1)\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\es\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\daota\Downloads\Long_BTL!2 (1)\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\fr\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\daota\Downloads\Long_BTL!2 (1)\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\it\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\daota\Downloads\Long_BTL!2 (1)\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\ja\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\daota\Downloads\Long_BTL!2 (1)\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\ko\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\daota\Downloads\Long_BTL!2 (1)\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\pt\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\daota\Downloads\Long_BTL!2 (1)\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\ru\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\daota\Downloads\Long_BTL!2 (1)\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\daota\Downloads\Long_BTL!2 (1)\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\daota\Downloads\Long_BTL!2 (1)\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\de\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\daota\Downloads\Long_BTL!2 (1)\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\es\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\daota\Downloads\Long_BTL!2 (1)\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\fr\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\daota\Downloads\Long_BTL!2 (1)\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\it\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\daota\Downloads\Long_BTL!2 (1)\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\ja\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\daota\Downloads\Long_BTL!2 (1)\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\ko\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\daota\Downloads\Long_BTL!2 (1)\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\pt\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\daota\Downloads\Long_BTL!2 (1)\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\ru\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\daota\Downloads\Long_BTL!2 (1)\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\daota\Downloads\Long_BTL!2 (1)\Long_BTL!2\Long_BTL!\BTL!\bin\Debug\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\daota\Downloads\Long_BTL!2 (1)\Long_BTL!2\Long_BTL!\BTL!\obj\Debug\BTL!.csproj.AssemblyReference.cache
+C:\Users\daota\Downloads\Long_BTL!2 (1)\Long_BTL!2\Long_BTL!\BTL!\obj\Debug\BTL_.FormDiemSV.resources
+C:\Users\daota\Downloads\Long_BTL!2 (1)\Long_BTL!2\Long_BTL!\BTL!\obj\Debug\BTL_.FormBCGV.resources
+C:\Users\daota\Downloads\Long_BTL!2 (1)\Long_BTL!2\Long_BTL!\BTL!\obj\Debug\BTL_.FormBCL.resources
+C:\Users\daota\Downloads\Long_BTL!2 (1)\Long_BTL!2\Long_BTL!\BTL!\obj\Debug\BTL_.FormBCSV.resources
+C:\Users\daota\Downloads\Long_BTL!2 (1)\Long_BTL!2\Long_BTL!\BTL!\obj\Debug\BTL_.FormDangNhap.resources
+C:\Users\daota\Downloads\Long_BTL!2 (1)\Long_BTL!2\Long_BTL!\BTL!\obj\Debug\BTL_.FormDiem.resources
+C:\Users\daota\Downloads\Long_BTL!2 (1)\Long_BTL!2\Long_BTL!\BTL!\obj\Debug\BTL_.FormLop.resources
+C:\Users\daota\Downloads\Long_BTL!2 (1)\Long_BTL!2\Long_BTL!\BTL!\obj\Debug\BTL_.FormMain.resources
+C:\Users\daota\Downloads\Long_BTL!2 (1)\Long_BTL!2\Long_BTL!\BTL!\obj\Debug\BTL_.FormBCMH.resources
+C:\Users\daota\Downloads\Long_BTL!2 (1)\Long_BTL!2\Long_BTL!\BTL!\obj\Debug\BTL_.FormMonHoc.resources
+C:\Users\daota\Downloads\Long_BTL!2 (1)\Long_BTL!2\Long_BTL!\BTL!\obj\Debug\BTL_.FormSV.resources
+C:\Users\daota\Downloads\Long_BTL!2 (1)\Long_BTL!2\Long_BTL!\BTL!\obj\Debug\BTL_.Properties.Resources.resources
+C:\Users\daota\Downloads\Long_BTL!2 (1)\Long_BTL!2\Long_BTL!\BTL!\obj\Debug\BTL!.csproj.GenerateResource.cache
+C:\Users\daota\Downloads\Long_BTL!2 (1)\Long_BTL!2\Long_BTL!\BTL!\obj\Debug\BTL!.csproj.CoreCompileInputs.cache
+C:\Users\daota\Downloads\Long_BTL!2 (1)\Long_BTL!2\Long_BTL!\BTL!\obj\Debug\BTL!.csproj.Up2Date
+C:\Users\daota\Downloads\Long_BTL!2 (1)\Long_BTL!2\Long_BTL!\BTL!\obj\Debug\BTL!.exe
+C:\Users\daota\Downloads\Long_BTL!2 (1)\Long_BTL!2\Long_BTL!\BTL!\obj\Debug\BTL!.pdb
